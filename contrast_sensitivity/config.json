@@ -1,0 +1,20 @@
+{
+  "train": 2000,
+  "test": 600,
+  "seeds": 2,
+  "seed_start": 40,
+  "trees": 100,
+  "jobs": 1,
+  "dt": 2.0,
+  "heterogeneity": 0.15,
+  "feedback": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "noise": [
+    0.03,
+    0.08
+  ],
+  "out": "contrast_sensitivity"
+}

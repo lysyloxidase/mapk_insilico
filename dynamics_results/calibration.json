@@ -1,0 +1,81 @@
+{
+  "calibration_seed": 59,
+  "calibration_n_per_candidate": 128,
+  "band_edges": [
+    0.0,
+    0.03,
+    0.1,
+    0.3
+  ],
+  "fine_edges": [
+    0.0,
+    0.01,
+    0.03,
+    0.06,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "protocols": {
+    "Kholodenko": [
+      {
+        "regime": "low",
+        "observation_time_s": 640,
+        "initial_phosphorylation_scale": 0.0
+      },
+      {
+        "regime": "middle",
+        "observation_time_s": 80,
+        "initial_phosphorylation_scale": 1.0
+      },
+      {
+        "regime": "high",
+        "observation_time_s": 160,
+        "initial_phosphorylation_scale": 0.0
+      }
+    ],
+    "Huang-Ferrell": [
+      {
+        "regime": "low",
+        "observation_time_s": 4,
+        "initial_phosphorylation_scale": 0.0
+      },
+      {
+        "regime": "middle",
+        "observation_time_s": 32,
+        "initial_phosphorylation_scale": 0.25
+      },
+      {
+        "regime": "high",
+        "observation_time_s": 16,
+        "initial_phosphorylation_scale": 0.25
+      }
+    ]
+  },
+  "fine_counts": {
+    "Kholodenko": [
+      139,
+      22,
+      34,
+      36,
+      59,
+      60
+    ],
+    "Huang-Ferrell": [
+      128,
+      31,
+      63,
+      40,
+      54,
+      34
+    ]
+  },
+  "common_weights": [
+    0.4155844155844156,
+    0.07142857142857142,
+    0.11038961038961038,
+    0.11688311688311688,
+    0.17532467532467533,
+    0.11038961038961038
+  ]
+}

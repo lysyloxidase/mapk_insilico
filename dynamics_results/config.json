@@ -1,0 +1,16 @@
+{
+  "train_per_regime": 600,
+  "test_per_regime": 200,
+  "seeds": 3,
+  "seed_start": 60,
+  "trees": 80,
+  "jobs": 1,
+  "calibration_n": 128,
+  "heterogeneity": 0.15,
+  "noise": [
+    0.01,
+    0.03,
+    0.08
+  ],
+  "out": "dynamics_results"
+}

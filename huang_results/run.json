@@ -1,0 +1,124 @@
+{
+  "args": {
+    "train": 2000,
+    "test": 600,
+    "seeds": 5,
+    "seed_start": 50,
+    "trees": 100,
+    "jobs": 1,
+    "observation_time": 8.0,
+    "heterogeneity": 0.15,
+    "noise": [
+      0.03,
+      0.0
+    ],
+    "out": "huang_results"
+  },
+  "source": "BIOMD0000000009",
+  "source_sha256": "9ba9698e8644b6504c296853cbbe642bb3c22042be528361c1fd24a57fe47c1d",
+  "roadrunner_version": "2.10.0",
+  "checks": {
+    "source_state_max_concentration_error": 8.388207906051548e-10,
+    "source_assignment_max_fraction_error": 6.991819345714134e-10,
+    "parameter_promotion_max_concentration_error": 0.0,
+    "nominal_mass_error": 9.269249141389639e-11,
+    "tolerance_response_max_fraction_error": 1.4447347651547204e-07,
+    "tolerance_effect_max_fraction_error": 1.3732525450116384e-08,
+    "identity_max_effect": 0.0,
+    "max_mass_error": 3.1845186210244236e-12
+  },
+  "calibration_selected_time_s": 8,
+  "history_times_s": [
+    6.0,
+    7.0,
+    8.0
+  ],
+  "horizons_s": [
+    1.0,
+    2.0
+  ],
+  "seed_metadata": [
+    {
+      "seed": 50,
+      "thresholds": [
+        0.00731392651984745,
+        0.018149950614711433
+      ],
+      "mass_errors": {
+        "train": 2.38102442764402e-06,
+        "IID": 3.6645646803515347e-07,
+        "IID_oracle": 3.6645646911935564e-07,
+        "OOD": 1.160484074206695e-06,
+        "OOD_oracle": 1.1604840845687767e-06,
+        "OOD_strength": 9.830643665775796e-07,
+        "OOD_strength_oracle": 9.830643417825988e-07
+      }
+    },
+    {
+      "seed": 51,
+      "thresholds": [
+        0.006939723946816893,
+        0.016527578849030066
+      ],
+      "mass_errors": {
+        "train": 4.658846349444209e-07,
+        "IID": 1.3347941187676765e-07,
+        "IID_oracle": 1.3347941079256548e-07,
+        "OOD": 6.293111041536885e-07,
+        "OOD_oracle": 6.293111076693947e-07,
+        "OOD_strength": 8.126789426595357e-09,
+        "OOD_strength_oracle": 8.126772403175646e-09
+      }
+    },
+    {
+      "seed": 52,
+      "thresholds": [
+        0.007000614255621077,
+        0.018372377944752168
+      ],
+      "mass_errors": {
+        "train": 2.2060997808640943e-06,
+        "IID": 2.7629916872958426e-07,
+        "IID_oracle": 2.762991689102846e-07,
+        "OOD": 1.1475024295585594e-06,
+        "OOD_oracle": 1.1475024384403436e-06,
+        "OOD_strength": 4.384455576378343e-08,
+        "OOD_strength_oracle": 4.3844545586739045e-08
+      }
+    },
+    {
+      "seed": 53,
+      "thresholds": [
+        0.007423073095614925,
+        0.017282775363667655
+      ],
+      "mass_errors": {
+        "train": 1.6246694735710366e-06,
+        "IID": 3.1660044993072256e-07,
+        "IID_oracle": 3.1660046010776693e-07,
+        "OOD": 4.514595433602331e-08,
+        "OOD_oracle": 4.5146000595316003e-08,
+        "OOD_strength": 1.8700414768134737e-06,
+        "OOD_strength_oracle": 1.8700413219532633e-06
+      }
+    },
+    {
+      "seed": 54,
+      "thresholds": [
+        0.00754971700227236,
+        0.01799022043470925
+      ],
+      "mass_errors": {
+        "train": 2.845372497455497e-06,
+        "IID": 1.410949531099881e-06,
+        "IID_oracle": 1.410949528879435e-06,
+        "OOD": 1.0476767522103747e-06,
+        "OOD_oracle": 1.0476767466086636e-06,
+        "OOD_strength": 9.736410784092857e-07,
+        "OOD_strength_oracle": 9.73641070082613e-07
+      }
+    }
+  ],
+  "wall_seconds": 1812.3083500862122,
+  "note": "Synthetic data. No explicit negative feedback in this model; feedback column is a compatibility field."
+}

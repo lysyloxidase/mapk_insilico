@@ -1,0 +1,52 @@
+{
+  "args": {
+    "train_per_regime": 600,
+    "test_per_regime": 200,
+    "seeds": 3,
+    "seed_start": 70,
+    "trees": 80,
+    "jobs": 1,
+    "noise": [
+      0.01,
+      0.03
+    ],
+    "calibration": "dynamics_results/calibration.json",
+    "out": "sequential_results"
+  },
+  "protocols": {
+    "Kholodenko": [
+      {
+        "regime": "low",
+        "observation_time_s": 640,
+        "initial_phosphorylation_scale": 0.0
+      },
+      {
+        "regime": "middle",
+        "observation_time_s": 80,
+        "initial_phosphorylation_scale": 1.0
+      },
+      {
+        "regime": "high",
+        "observation_time_s": 160,
+        "initial_phosphorylation_scale": 0.0
+      }
+    ],
+    "Huang-Ferrell": [
+      {
+        "regime": "low",
+        "observation_time_s": 4,
+        "initial_phosphorylation_scale": 0.0
+      },
+      {
+        "regime": "middle",
+        "observation_time_s": 32,
+        "initial_phosphorylation_scale": 0.25
+      },
+      {
+        "regime": "high",
+        "observation_time_s": 16,
+        "initial_phosphorylation_scale": 0.25
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "args": {
+    "train_per_regime": 600,
+    "test_per_regime": 200,
+    "seeds": 3,
+    "seed_start": 70,
+    "trees": 80,
+    "jobs": 1,
+    "noise": [
+      0.01,
+      0.03
+    ],
+    "calibration": "dynamics_results/calibration.json",
+    "out": "sequential_results"
+  },
+  "protocols": {
+    "Kholodenko": [
+      {
+        "regime": "low",
+        "observation_time_s": 640,
+        "initial_phosphorylation_scale": 0.0
+      },
+      {
+        "regime": "middle",
+        "observation_time_s": 80,
+        "initial_phosphorylation_scale": 1.0
+      },
+      {
+        "regime": "high",
+        "observation_time_s": 160,
+        "initial_phosphorylation_scale": 0.0
+      }
+    ],
+    "Huang-Ferrell": [
+      {
+        "regime": "low",
+        "observation_time_s": 4,
+        "initial_phosphorylation_scale": 0.0
+      },
+      {
+        "regime": "middle",
+        "observation_time_s": 32,
+        "initial_phosphorylation_scale": 0.25
+      },
+      {
+        "regime": "high",
+        "observation_time_s": 16,
+        "initial_phosphorylation_scale": 0.25
+      }
+    ]
+  },
+  "checks": {
+    "Kholodenko": {
+      "response_max_fraction_error": 1.3928094905746313e-06,
+      "effect_max_fraction_error": 4.594142182928751e-06,
+      "max_mass_error": 0.0
+    },
+    "Huang-Ferrell": {
+      "response_max_fraction_error": 8.488434866116279e-08,
+      "effect_max_fraction_error": 2.510629004692788e-08,
+      "max_mass_error": 1.9863389000747875e-09
+    }
+  },
+  "mass_errors": [
+    {
+      "seed": 70,
+      "generator": "Kholodenko",
+      "mass_error": 0.0
+    },
+    {
+      "seed": 70,
+      "generator": "Huang-Ferrell",
+      "mass_error": 2.6050513910738306e-06
+    },
+    {
+      "seed": 71,
+      "generator": "Kholodenko",
+      "mass_error": 0.0
+    },
+    {
+      "seed": 71,
+      "generator": "Huang-Ferrell",
+      "mass_error": 3.1800394067159347e-06
+    },
+    {
+      "seed": 72,
+      "generator": "Kholodenko",
+      "mass_error": 0.0
+    },
+    {
+      "seed": 72,
+      "generator": "Huang-Ferrell",
+      "mass_error": 5.947710695986796e-07
+    }
+  ],
+  "wall_seconds": 1491.2398278713226,
+  "note": "Synthetic data. Only the early measurement and protocol enter the sequential decision."
+}

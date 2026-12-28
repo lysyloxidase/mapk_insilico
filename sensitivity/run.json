@@ -1,0 +1,37 @@
+{
+  "args": {
+    "train": 900,
+    "test": 250,
+    "seeds": 2,
+    "jobs": 2,
+    "dt": 2,
+    "out": "sensitivity",
+    "trees": 60,
+    "feedback": [
+      0.1,
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "noise": [
+      0.03
+    ],
+    "heterogeneity": 0.15,
+    "seed_start": 10
+  },
+  "checks": {
+    "step_halving_max_fraction_error": 2.6304761235884655e-07,
+    "adaptive_solver_max_fraction_error": 1.4831953147146729e-09
+  },
+  "wall_seconds": 10.295306921005249,
+  "example_times_s": [
+    600,
+    700,
+    800,
+    900,
+    1000
+  ],
+  "example_feedback_trajectory": null,
+  "note": "Synthetic, not experimental or clinical data. Bootstrap conditional on fitted model and simulator."
+}

@@ -1,0 +1,54 @@
+{
+  "args": {
+    "train": 2000,
+    "test": 600,
+    "seeds": 2,
+    "seed_start": 30,
+    "trees": 100,
+    "jobs": 1,
+    "dt": 2.0,
+    "heterogeneity": 0.15,
+    "feedback": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "noise": [
+      0.03,
+      0.08
+    ],
+    "out": "hybrid_sensitivity"
+  },
+  "checks": {
+    "step_halving_max_fraction_error": 2.6304761235884655e-07,
+    "adaptive_solver_max_fraction_error": 1.4831959186759984e-09
+  },
+  "strata": [
+    {
+      "seed": 30,
+      "reference_feedback": 1.0,
+      "thresholds": [
+        0.18814434614375708,
+        0.2717034267597377
+      ],
+      "common_support": [
+        0.061827412128760445,
+        0.29148607456786074
+      ]
+    },
+    {
+      "seed": 31,
+      "reference_feedback": 1.0,
+      "thresholds": [
+        0.19101531011384842,
+        0.27427257219817874
+      ],
+      "common_support": [
+        0.07124121108801341,
+        0.29135813584956843
+      ]
+    }
+  ],
+  "wall_seconds": 285.56725025177,
+  "note": "Synthetic data. Bootstrap conditional on fitted models. Noise draws shared across scenarios."
+}

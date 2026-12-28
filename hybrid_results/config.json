@@ -1,0 +1,17 @@
+{
+  "train": 2000,
+  "test": 600,
+  "seeds": 5,
+  "seed_start": 30,
+  "trees": 100,
+  "jobs": 1,
+  "dt": 2.0,
+  "heterogeneity": 0.15,
+  "feedback": [
+    1.0
+  ],
+  "noise": [
+    0.03
+  ],
+  "out": "hybrid_results"
+}

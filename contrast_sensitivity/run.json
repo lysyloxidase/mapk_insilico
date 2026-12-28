@@ -1,0 +1,32 @@
+{
+  "args": {
+    "train": 2000,
+    "test": 600,
+    "seeds": 2,
+    "seed_start": 40,
+    "trees": 100,
+    "jobs": 1,
+    "dt": 2.0,
+    "heterogeneity": 0.15,
+    "feedback": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "noise": [
+      0.03,
+      0.08
+    ],
+    "out": "contrast_sensitivity"
+  },
+  "checks": {
+    "step_halving_max_fraction_error": 2.6304761235884655e-07,
+    "adaptive_solver_max_fraction_error": 1.4831959186759984e-09,
+    "paired_step_halving_max_fraction_error": 5.234580563312496e-07,
+    "identical_control_effect": 0.0
+  },
+  "wall_seconds": 22002.06869506836,
+  "target": "control MAPK-PP minus perturbed MAPK-PP",
+  "skill_reference": "zero_effect",
+  "note": "Synthetic paired labels; shared noise draws across scenarios."
+}
